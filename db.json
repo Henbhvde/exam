@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Багш Энх",
+      "email": "teacher@lms.mn",
+      "password": "123456",
+      "role": "teacher",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "name": "Сурагч Болд",
+      "email": "student@lms.mn",
+      "password": "123456",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": "u3",
+      "name": "Админ Сараа",
+      "email": "admin@lms.mn",
+      "password": "123456",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "name": "Goo",
+      "email": "mwafour2@gmail.com",
+      "password": "12345",
+      "role": "admin",
+      "active": true,
+      "id": "iC10H-u9BsU"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "React үндэс",
+      "description": "Component, props, state, hooks ашиглан SPA бүтээх.",
+      "category": "Frontend",
+      "teacherId": "u1",
+      "teacherName": "Багш Энх",
+      "enrolledStudentIds": [
+        "u2"
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "REST API ба JSON Server",
+      "description": "CRUD endpoint, axios, route guard бүхий backend integration.",
+      "category": "Backend",
+      "teacherId": "u1",
+      "teacherName": "Багш Энх",
+      "enrolledStudentIds": []
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "courseId": "c1",
+      "title": "Auth context хийх",
+      "description": "Context болон localStorage ашиглан login session хадгал.",
+      "dueDate": "2026-05-10"
+    },
+    {
+      "id": "a2",
+      "courseId": "c1",
+      "title": "Course CRUD",
+      "description": "Хичээл нэмэх, засах, устгах UI хий.",
+      "dueDate": "2026-05-12"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "s1",
+      "assignmentId": "a1",
+      "studentId": "u2",
+      "studentName": "Сурагч Болд",
+      "answer": "AuthProvider болон ProtectedRoute ашиглав.",
+      "status": "submitted"
+    }
+  ],
+  "grades": [
+    {
+      "id": "g1",
+      "studentId": "u2",
+      "studentName": "Сурагч Болд",
+      "courseId": "c1",
+      "courseTitle": "React үндэс",
+      "teacherId": "u1",
+      "score": 92,
+      "feedback": "Hooks-ийн хэрэглээ сайн."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
